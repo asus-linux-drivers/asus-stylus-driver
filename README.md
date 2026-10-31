@@ -76,13 +76,11 @@ Thank you very much [github.com/mohamed-badaoui](github.com/mohamed-badaoui) and
 
 ## Existing similar projects
 
-I do not know any.
+- [The ASUS Pen 3.0 (SA205H) with ASUS ProArt PX13 (HN7306)] https://github.com/gonzalezerik/px13-sa205h-linux
 
 **Why was this project created?** As a supplement driver which adds support bind not bound buttons by the origin driver for X11/Wayland and to allows rebind button events on X11 (Wayland does not allow exclusive input device grabbing so key events would be sent 2 times).
 
 ## Stargazer evolution for the project
-
-## Star History
 
 ## Star History
 
